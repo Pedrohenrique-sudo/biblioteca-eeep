@@ -1,0 +1,113 @@
+/* ===== TEMA EEP - GLOBAL ===== */
+
+/* Fundo padrão */
+body {
+    background: #B5B1A7 !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5, h6 {
+    color: #1B7A3D;
+}
+
+/* Links */
+a {
+    color: #1B7A3D;
+    text-decoration: none;
+}
+a:hover {
+    color: #0F5A2A;
+    text-decoration: underline;
+}
+
+/* Tabelas */
+.table thead th {
+    background: #1B7A3D !important;
+    color: #FFFFFF !important;
+    border: none !important;
+}
+
+/* Paginação */
+.page-item.active .page-link {
+    background: #1B7A3D !important;
+    border-color: #1B7A3D !important;
+    color: #FFFFFF !important;
+}
+.page-link {
+    color: #1B7A3D !important;
+}
+.page-link:hover {
+    color: #0F5A2A !important;
+}
+
+/* Alertas */
+.alert-success {
+    background: #d4edda !important;
+    border-color: #1B7A3D !important;
+    color: #0F5A2A !important;
+}
+.alert-warning {
+    background: #fff3cd !important;
+    border-color: #1B7A3D !important;
+    color: #856404 !important;
+}
+
+/* Badges */
+.badge-success {
+    background: #1B7A3D !important;
+    color: #FFFFFF !important;
+}
+.badge-warning {
+    background: #1B7A3D !important;
+    color: #0F5A2A !important;
+}
+
+/* Modais */
+.modal-header {
+    background: #1B7A3D !important;
+    color: #FFFFFF !important;
+    border-bottom: 3px solid #1B7A3D !important;
+}
+.modal-header .btn-close {
+    color: #FFFFFF !important;
+}
+
+/* Cards */
+.card {
+    border-top: 3px solid #1B7A3D !important;
+    border-radius: 12px !important;
+}
+
+/* Formulários */
+.form-control:focus {
+    border-color: #1B7A3D !important;
+    box-shadow: 0 0 0 0.2rem rgba(27, 122, 61, 0.25) !important;
+}
+
+/* Botões */
+.btn-primary {
+    background: #1B7A3D !important;
+    border-color: #1B7A3D !important;
+}
+.btn-primary:hover {
+    background: #0F5A2A !important;
+    border-color: #0F5A2A !important;
+}
+.btn-outline-primary {
+    color: #1B7A3D !important;
+    border-color: #1B7A3D !important;
+}
+.btn-outline-primary:hover {
+    background: #1B7A3D !important;
+    color: #FFFFFF !important;
+}
+
+/* Footer */
+.footer-eep {
+    background: #1B7A3D;
+    color: #FFFFFF;
+    padding: 15px 0;
+    text-align: center;
+    border-top: 3px solid #1B7A3D;
+}

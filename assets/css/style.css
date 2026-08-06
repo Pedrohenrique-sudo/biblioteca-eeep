@@ -1,0 +1,256 @@
+/* Estilos Gerais */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+}
+
+/* Sidebar */
+.sidebar {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #2d3436 0%, #1a1a2e 100%);
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+}
+.sidebar .nav-link {
+    color: #dfe6e9;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin: 4px 10px;
+    transition: all 0.3s;
+}
+.sidebar .nav-link:hover {
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    transform: translateX(5px);
+}
+.sidebar .nav-link.active {
+    background: linear-gradient(135deg, #1B7A3D 0%, #0F5A2A 100%);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(102,126,234,0.4);
+}
+.sidebar .nav-link i { width: 25px; }
+
+/* Cards */
+.stat-card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s;
+    overflow: hidden;
+}
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+.stat-card .icon {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 2.5rem;
+    opacity: 0.2;
+}
+.stat-card .number { font-size: 2rem; font-weight: 700; }
+.stat-card .label { font-size: 0.9rem; opacity: 0.8; }
+
+/* Cards Modernos */
+.card-modern {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+}
+.card-modern:hover { box-shadow: 0 5px 25px rgba(0,0,0,0.15); }
+
+/* Botões */
+.btn-gradient {
+    background: linear-gradient(135deg, #1B7A3D 0%, #0F5A2A 100%);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 25px;
+    transition: all 0.3s;
+}
+.btn-gradient:hover {
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(102,126,234,0.4);
+}
+
+/* Badges */
+.badge-status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Tabelas */
+.table th {
+    border-top: none;
+    font-weight: 600;
+    color: #2d3436;
+}
+.table-hover tbody tr:hover { background: rgba(102,126,234,0.05); }
+
+/* Avatar */
+.profile-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1B7A3D 0%, #0F5A2A 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+.profile-avatar i { font-size: 40px; color: #fff; }
+
+/* Cards de Recursos */
+.card-recurso {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s;
+}
+.card-recurso:hover { transform: translateY(-5px); box-shadow: 0 5px 25px rgba(0,0,0,0.15); }
+.card-recurso img { height: 200px; object-fit: cover; }
+
+/* Alertas */
+.alert-modern {
+    border: none;
+    border-radius: 12px;
+    padding: 15px 20px;
+}
+
+/* Animações */
+.animate-fade-in {
+    animation: fadeInUp 0.5s ease;
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .sidebar { min-height: auto; }
+}
+
+/* ===== TEMA EEP VENCESLAU VIEIRA BATISTA ===== */
+/* Garantir que todas as páginas tenham o tema */
+
+body {
+    background: #B5B1A7 !important;
+}
+
+/* Cores da Escola */
+.eep-verde { color: #1B7A3D; }
+.eep-verde-bg { background: #1B7A3D; }
+.eep-amarelo { color: #1B7A3D; }
+.eep-amarelo-bg { background: #1B7A3D; }
+
+/* Botões padrão */
+.btn-eep {
+    background: #1B7A3D;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+.btn-eep:hover {
+    background: #0F5A2A;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(27, 122, 61, 0.3);
+}
+
+.btn-eep-outline {
+    background: transparent;
+    color: #1B7A3D;
+    border: 2px solid #1B7A3D;
+    padding: 10px 25px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+.btn-eep-outline:hover {
+    background: #1B7A3D;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+/* ===== TRANSIÇÕES DE PÁGINA ===== */
+.page-content {
+    opacity: 1;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.page-content.fade-out {
+    opacity: 0;
+    transform: translateY(20px);
+}
+.page-content.fade-in {
+    animation: pageSlideIn 0.5s ease forwards;
+}
+
+@keyframes pageSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Overlay de Transição */
+.page-transition-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1B7A3D 0%, #0F5A2A 100%);
+    z-index: 99999;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+.page-transition-overlay.active {
+    opacity: 1;
+}
+
+/* Loader da Transição */
+.page-loader-transition {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100000;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.page-loader-transition.active {
+    display: flex;
+}
+.page-loader-transition .spinner {
+    width: 50px;
+    height: 50px;
+    border: 4px solid rgba(255,255,255,0.15);
+    border-top: 4px solid #1B7A3D;
+    border-radius: 50%;
+    animation: spinTransition 0.8s linear infinite;
+}
+.page-loader-transition .text {
+    color: #FFFFFF;
+    font-weight: 600;
+    margin-top: 15px;
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+@keyframes spinTransition {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

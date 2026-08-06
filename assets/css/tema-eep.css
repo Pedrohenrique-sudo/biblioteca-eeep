@@ -1,0 +1,300 @@
+/* ===== TEMA EEP VENCESLAU VIEIRA BATISTA ===== */
+
+/* Cores da Escola */
+:root {
+    --eep-verde: #1B7A3D;
+    --eep-verde-claro: #2E9B54;
+    --eep-verde-escuro: #0F5A2A;
+    --eep-amarelo: #1B7A3D;
+    --eep-amarelo-claro: #FFD700;
+    --eep-branco: #FFFFFF;
+    --eep-cinza: #B5B1A7;
+    --eep-preto: #1A1A1A;
+}
+
+/* Fundo geral */
+body {
+    background: var(--eep-cinza) !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.navbar-dark {
+    background: var(--eep-verde) !important;
+    border-bottom: 3px solid var(--eep-amarelo);
+}
+.navbar-dark .navbar-brand {
+    color: var(--eep-branco) !important;
+    font-weight: 700;
+}
+.navbar-dark .navbar-brand i {
+    color: var(--eep-amarelo);
+}
+.navbar-dark .nav-link {
+    color: rgba(255,255,255,0.9) !important;
+}
+.navbar-dark .nav-link:hover {
+    color: var(--eep-amarelo) !important;
+}
+.navbar-dark .btn-outline-light {
+    border-color: var(--eep-amarelo);
+    color: var(--eep-amarelo);
+}
+.navbar-dark .btn-outline-light:hover {
+    background: var(--eep-amarelo);
+    color: var(--eep-verde);
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    background: linear-gradient(180deg, var(--eep-verde-escuro) 0%, var(--eep-verde) 100%) !important;
+    border-right: 3px solid var(--eep-amarelo);
+}
+.sidebar .nav-link {
+    color: rgba(255,255,255,0.8) !important;
+}
+.sidebar .nav-link:hover {
+    background: rgba(255,255,255,0.1) !important;
+    color: var(--eep-amarelo) !important;
+}
+.sidebar .nav-link.active {
+    background: var(--eep-amarelo) !important;
+    color: var(--eep-verde-escuro) !important;
+    font-weight: 700;
+}
+.sidebar .nav-link.active i {
+    color: var(--eep-verde-escuro);
+}
+.sidebar .profile-avatar {
+    border: 3px solid var(--eep-amarelo) !important;
+}
+.sidebar .badge {
+    background: var(--eep-amarelo) !important;
+    color: var(--eep-verde-escuro) !important;
+    font-weight: 700;
+}
+
+/* ===== CARDS ===== */
+.stat-card.bg-primary {
+    background: linear-gradient(135deg, var(--eep-verde) 0%, var(--eep-verde-escuro) 100%) !important;
+}
+.stat-card.bg-success {
+    background: linear-gradient(135deg, #1B7A3D 0%, #0F5A2A 100%) !important;
+}
+.stat-card.bg-warning {
+    background: linear-gradient(135deg, var(--eep-amarelo) 0%, #D4A017 100%) !important;
+    color: var(--eep-verde-escuro) !important;
+}
+.stat-card.bg-info {
+    background: linear-gradient(135deg, #2E9B54 0%, #1B7A3D 100%) !important;
+}
+.stat-card.bg-danger {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%) !important;
+}
+
+/* ===== BOTÕES ===== */
+.btn-gradient {
+    background: linear-gradient(135deg, var(--eep-verde) 0%, var(--eep-verde-escuro) 100%) !important;
+    color: var(--eep-branco) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 10px 25px !important;
+    transition: all 0.3s ease !important;
+}
+.btn-gradient:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(27, 122, 61, 0.4);
+    color: var(--eep-branco) !important;
+}
+.btn-gradient i {
+    color: var(--eep-amarelo);
+}
+
+.btn-login {
+    background: linear-gradient(135deg, var(--eep-verde) 0%, var(--eep-verde-escuro) 100%) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    color: var(--eep-branco) !important;
+}
+.btn-login:hover {
+    box-shadow: 0 8px 25px rgba(27, 122, 61, 0.4);
+}
+.btn-login i {
+    color: var(--eep-amarelo);
+}
+
+/* ===== BADGES ===== */
+.badge-primary {
+    background: var(--eep-verde) !important;
+    color: var(--eep-branco) !important;
+}
+.badge-warning {
+    background: var(--eep-amarelo) !important;
+    color: var(--eep-verde-escuro) !important;
+}
+.badge-info {
+    background: var(--eep-verde-claro) !important;
+    color: var(--eep-branco) !important;
+}
+.badge-success {
+    background: var(--eep-verde) !important;
+    color: var(--eep-branco) !important;
+}
+
+/* ===== TABLE ===== */
+.table th {
+    background: var(--eep-verde) !important;
+    color: var(--eep-branco) !important;
+    border: none !important;
+}
+
+/* ===== LINKS ===== */
+a:not(.btn):not(.nav-link):not(.dropdown-item) {
+    color: var(--eep-verde) !important;
+}
+a:not(.btn):not(.nav-link):not(.dropdown-item):hover {
+    color: var(--eep-verde-escuro) !important;
+}
+
+/* ===== WELCOME ===== */
+.welcome-text {
+    background: linear-gradient(135deg, var(--eep-verde) 0%, var(--eep-amarelo) 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    font-weight: 700 !important;
+}
+
+/* ===== PAGINAÇÃO ===== */
+.page-item.active .page-link {
+    background: var(--eep-verde) !important;
+    border-color: var(--eep-verde) !important;
+}
+.page-link {
+    color: var(--eep-verde) !important;
+}
+.page-link:hover {
+    color: var(--eep-verde-escuro) !important;
+}
+
+/* ===== FORMULÁRIOS ===== */
+.form-control:focus {
+    border-color: var(--eep-verde) !important;
+    box-shadow: 0 0 0 0.2rem rgba(27, 122, 61, 0.25) !important;
+}
+
+/* ===== MODAL ===== */
+.modal-header {
+    background: var(--eep-verde) !important;
+    color: var(--eep-branco) !important;
+    border-bottom: 3px solid var(--eep-amarelo) !important;
+}
+
+/* ===== DARK MODE ===== */
+body.dark-mode {
+    background: #1a1a1a !important;
+}
+body.dark-mode .sidebar {
+    background: linear-gradient(180deg, #0d1117 0%, #161b22 100%) !important;
+}
+body.dark-mode .content-card {
+    background: #2d2d2d !important;
+    border-color: var(--eep-verde) !important;
+}
+/* Fundo do Dashboard - Cinza EEP */
+.dashboard-area {
+    background: #B5B1A7 !important;
+    border-radius: 20px 0 0 20px;
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Cards no Dashboard */
+.dashboard-area .stat-card {
+    border: none;
+    border-radius: 20px;
+    padding: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.dashboard-area .stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.dashboard-area .stat-card .icon {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-size: 3rem;
+    opacity: 0.15;
+}
+
+.dashboard-area .stat-card .number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.dashboard-area .stat-card .label {
+    font-size: 0.85rem;
+    opacity: 0.85;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dashboard-area .stat-card .trend {
+    font-size: 0.75rem;
+    margin-top: 5px;
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.2);
+}
+
+.dashboard-area .stat-card.bg-primary { background: linear-gradient(135deg, #1B7A3D 0%, #0F5A2A 100%) !important; }
+.dashboard-area .stat-card.bg-success { background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%) !important; }
+.dashboard-area .stat-card.bg-warning { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%) !important; }
+.dashboard-area .stat-card.bg-info { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%) !important; }
+.dashboard-area .stat-card.bg-danger { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%) !important; }
+.dashboard-area .stat-card.bg-dark { background: linear-gradient(135deg, #2d3436 0%, #1a1a2e 100%) !important; }
+
+/* Content Cards no Dashboard */
+.dashboard-area .content-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    background: #ffffff;
+}
+.dashboard-area .content-card:hover {
+    box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+}
+.dashboard-area .content-card .card-header {
+    background: transparent;
+    border-bottom: 2px solid #e9ecef;
+    padding: 18px 24px;
+    font-weight: 600;
+}
+.dashboard-area .content-card .card-body {
+    padding: 20px 24px;
+}
+
+/* Dark Mode para o Dashboard */
+body.dark-mode .dashboard-area {
+    background: #1a1a1a !important;
+}
+body.dark-mode .dashboard-area .content-card {
+    background: #2d2d2d;
+    border: 1px solid #3d3d3d;
+}
+body.dark-mode .dashboard-area .content-card .card-header {
+    border-bottom-color: #3d3d3d;
+    color: #e0e0e0;
+}
+body.dark-mode .dashboard-area .stat-card {
+    border: 1px solid #3d3d3d;
+}

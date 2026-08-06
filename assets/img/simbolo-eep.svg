@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Fundo -->
+  <rect width="300" height="400" rx="20" fill="#1B7A3D"/>
+  
+  <!-- Escudo Principal -->
+  <path d="M150 30 L260 80 L260 200 L150 270 L40 200 L40 80 Z" fill="#FFFFFF" stroke="#F5B81B" stroke-width="5"/>
+  
+  <!-- Livro Aberto -->
+  <path d="M100 120 L150 140 L200 120 L200 190 L150 210 L100 190 Z" fill="#1B7A3D" opacity="0.9"/>
+  <path d="M100 120 L150 140 L150 210 L100 190 Z" fill="#0F5A2A" opacity="0.7"/>
+  <path d="M200 120 L150 140 L150 210 L200 190 Z" fill="#0F5A2A" opacity="0.7"/>
+  
+  <!-- Páginas -->
+  <line x1="150" y1="140" x2="150" y2="210" stroke="#F5B81B" stroke-width="2"/>
+  <line x1="125" y1="130" x2="125" y2="200" stroke="#F5B81B" stroke-width="1" opacity="0.5"/>
+  <line x1="175" y1="130" x2="175" y2="200" stroke="#F5B81B" stroke-width="1" opacity="0.5"/>
+  
+  <!-- Texto EEP -->
+  <text x="150" y="260" font-family="Arial, sans-serif" font-size="32" font-weight="900" fill="#F5B81B" text-anchor="middle" letter-spacing="6">EEP</text>
+  
+  <!-- Texto Completo -->
+  <text x="150" y="290" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">VENCESLAU VIEIRA BATISTA</text>
+  
+  <!-- Estrelas -->
+  <circle cx="70" cy="70" r="8" fill="#F5B81B" opacity="0.9"/>
+  <circle cx="230" cy="70" r="8" fill="#F5B81B" opacity="0.9"/>
+  <circle cx="150" cy="45" r="6" fill="#F5B81B" opacity="0.7"/>
+  
+  <!-- Linhas Decorativas -->
+  <line x1="60" y1="95" x2="240" y2="95" stroke="#F5B81B" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Ano de Fundação -->
+  <text x="150" y="330" font-family="Arial, sans-serif" font-size="14" font-weight="300" fill="#F5B81B" text-anchor="middle">Fundação: 2004</text>
+  
+  <!-- Cidade -->
+  <text x="150" y="355" font-family="Arial, sans-serif" font-size="12" font-weight="300" fill="#FFFFFF" opacity="0.8" text-anchor="middle">BOA VIAGEM - CEARÁ</text>
+  
+  <!-- Rodapé Decorativo -->
+  <rect x="70" y="370" width="160" height="3" rx="1.5" fill="#F5B81B" opacity="0.5"/>
+</svg>
